@@ -1,0 +1,16 @@
+# Work by others in this app
+
+- Surroundings: Poly Haven (polyhaven.com), CC0. Pictures used: rogland_clear_night, lakeside_sunrise, venice_sunset, cape_hill, kiara_1_dawn, snowy_forest_path_01, simons_town_rocks, kloppenheim_06_puresky, pretville_cinema.
+- Icons: Ionicons, MIT.
+- Font: Inter, SIL Open Font License 1.1.
+- Hand models (`hand_find.tflite`, `hand_read.tflite`, `hand_read_light.tflite`): the palm detector and the full and light landmark models of Google MediaPipe Hands, Apache 2.0. They run on Google LiteRT 2.4.2, Apache 2.0. What leads from the camera picture to the models and from one model to the next is this app's own code, after the arithmetic that MediaPipe publishes with them.
+- Sharpening: RCAS from AMD FidelityFX Super Resolution 1.0, MIT.
+- Other apps in windows: Shizuku API, Apache 2.0.
+- Common Bangla words (`bangla.txt`): FrequencyWords by Hermit Dave, from OpenSubtitles, CC BY-SA 4.0. Changed: only words in Bangla letters that occur at least 4 times.
+- The hand that holds the katana: made by adapting the right hand of the WebXR Input Profiles assets (`generic-hand`, Amazon.com, Inc. or its affiliates), MIT.
+- English to Bangla: Mozilla's Firefox Translations model en-bn, MPL 2.0 (https://www.mozilla.org/MPL/2.0/), from https://github.com/mozilla/translations. Changed: unpacked. The code that runs it is this app's own.
+
+## Text reading
+Google ML Kit (text-recognition 16.0.1), closed source, under the ML Kit terms of service
+(https://developers.google.com/ml-kit/terms). It works on the phone; ML Kit sends Google usage statistics, not the
+pictures or texts.

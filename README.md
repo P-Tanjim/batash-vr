@@ -1,0 +1,85 @@
+<p align="center"><img src="media/banner.jpg" alt="Batash VR: hand-controlled VR on an ordinary Android phone" width="100%"></p>
+
+<p align="center">
+<a href="../../releases/latest/download/BatashVR.apk"><b>Download the APK</b></a> ·
+<a href="#install">Install</a> ·
+<a href="README.bn.md">বাংলা</a> ·
+<a href="../../issues">Report a problem</a>
+</p>
+
+Batash VR turns an ordinary Android phone into a VR headset that you control with your bare hand. App windows float in your own room, and you point, pinch and drag them. There is no controller to buy.
+
+A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one person's attempt to get something like it out of a phone they already own.
+
+<p align="center"><img src="media/kopa.gif" alt="Kopa: cutting blocks with a katana to the beat of a song" width="480"></p>
+<p align="center"><sub>Kopa, the built-in block-cutting game. This clip was rendered on a computer from the app's own game code.</sub></p>
+
+## What it does
+
+- **Follows your hand with the phone's back camera.** Touch thumb and index finger together to click.
+- **Follows your head without a gyroscope.** The app watches how your room moves in the camera picture. It was built on a phone that has no gyroscope at all.
+- **Floats windows in your room:** YouTube, a browser, notes, a calculator, photos, a clock and a teleprompter. They stay where you put them.
+- **Cinema:** watch videos on a big screen in a dark hall, including 360° and 3D videos.
+- **Kopa:** cut blocks with a katana in time with the music. You can use your own songs.
+- **Onubad:** look at English text and read it in Bangla, on the phone itself.
+- **Bangla typing:** write "ami valo asi" and get Bangla letters.
+- **Places:** swap your room for a starry night, a lake, a snowy forest and more.
+- **Recording:** save what you see as a normal video, ready to post.
+
+| The menu | Places |
+| --- | --- |
+| <img src="media/menu.jpg" alt="The menu floating in a room"> | <img src="media/places.jpg" alt="Choosing a place, with the starry night around you"> |
+
+<sub>Pictures come from an emulator and from earlier versions, so details may look different.</sub>
+
+## What you need
+
+- Android 9 or newer, on a 64-bit ARM phone (nearly all phones of recent years)
+- A working back camera
+- For the full VR view: any phone VR box that leaves the back camera uncovered. You can also try the app with the phone in your hand.
+
+> [!NOTE]
+> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand. It ran at a steady 30 fps there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
+
+## Install
+
+1. On your phone, download [BatashVR.apk](../../releases/latest/download/BatashVR.apk) (60 MB).
+2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
+3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
+4. Open Batash VR and allow the camera.
+
+To update, install the new APK over the old one. Your settings stay. The app's menus are in Bangla written with English letters.
+
+## How to use it
+
+| To do this | Do this |
+| --- | --- |
+| Aim | Look at the thing |
+| Click | Touch thumb and index finger together |
+| Scroll | Hold the pinch and move your hand up or down |
+| Move a window | Hold the bar under it and turn |
+| Bring a window closer or push it away | Hold the bar and pull or push your hand |
+
+Good light helps the camera see your hand.
+
+## Known problems
+
+- In 0.13 a "ghost" hand can sometimes click after your hand has left the view, and the "Aro" (More) menu does not always close. The next version works on both.
+- Very fast hand moves can lose the hand.
+- It uses about 22% of the battery an hour, and the phone gets warm.
+- Opening your other phone apps in a window needs Shizuku and has not been tested yet.
+- The app follows your head turning, not walking.
+
+## Privacy
+
+Hand and head tracking run on your phone, and so does Onubad. Three things use the internet: web pages and YouTube, voice typing, and Google's text reader (ML Kit), which sends Google usage statistics but not your pictures or text. The app asks for the camera to see your hand and room, and for the microphone for voice typing and recording.
+
+## Like it?
+
+Give the repository a ⭐ so that more people find it, and choose **Watch → Custom → Releases** to hear about new versions.
+
+## Credits
+
+Batash VR is free to download and use. Its source code is not published. It uses work by others, listed with their licences in [CREDITS.md](CREDITS.md).
+
+Batash VR is not connected to Meta or Google.

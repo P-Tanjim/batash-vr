@@ -1,0 +1,23 @@
+name: How it runs on my phone
+description: Tell us if Batash VR works on your phone (English, Bangla or Banglish)
+title: "[Phone] "
+body:
+  - type: input
+    id: phone
+    attributes: { label: Phone model, placeholder: "e.g. Redmi Note 13" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Batash VR version, placeholder: "e.g. 0.13" }
+    validations: { required: true }
+  - type: dropdown
+    id: works
+    attributes:
+      label: Does it work?
+      options: ["Yes, well", "Yes, with problems", "No"]
+    validations: { required: true }
+  - type: textarea
+    id: notes
+    attributes:
+      label: What happened?
+      description: "The start page shows \"Shesh bar er hisab\" with a Copy button. Pasting that here helps a lot. Issues are public, so leave out private details."
