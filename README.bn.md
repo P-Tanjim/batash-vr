@@ -1,6 +1,6 @@
 <p align="center"><img src="media/banner.jpg" alt="Batash VR" width="100%"></p>
 
-<p align="center"><a href="../../releases/latest/download/BatashVR.apk"><b>APK ডাউনলোড করুন</b></a> · <a href="README.md">English</a> · <a href="../../issues">সমস্যা জানান</a></p>
+<p align="center"><a href="../../raw/main/download/BatashVR.apk"><b>APK ডাউনলোড করুন</b></a> · <a href="README.md">English</a> · <a href="../../issues">সমস্যা জানান</a></p>
 
 # Batash VR
 
@@ -24,7 +24,7 @@
 
 ## কীভাবে ইনস্টল করবেন
 
-1. ফোনে [BatashVR.apk](../../releases/latest/download/BatashVR.apk) (60 MB) ডাউনলোড করুন।
+1. ফোনে [BatashVR.apk](../../raw/main/download/BatashVR.apk) (60 MB) ডাউনলোড করুন।
 2. ফাইলটা খুলুন। ব্রাউজার থেকে ইনস্টলের অনুমতি চাইলে দিন, তারপর **Install** চাপুন।
 3. Play Store থেকে না আসায় Google Play Protect সতর্ক করতে পারে।
 4. অ্যাপ খুলে ক্যামেরার অনুমতি দিন।

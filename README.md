@@ -1,7 +1,7 @@
 <p align="center"><img src="media/banner.jpg" alt="Batash VR: hand-controlled VR on an ordinary Android phone" width="100%"></p>
 
 <p align="center">
-<a href="../../releases/latest/download/BatashVR.apk"><b>Download the APK</b></a> ·
+<a href="../../raw/main/download/BatashVR.apk"><b>Download the APK</b></a> ·
 <a href="#install">Install</a> ·
 <a href="README.bn.md">বাংলা</a> ·
 <a href="../../issues">Report a problem</a>
@@ -43,7 +43,7 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 ## Install
 
-1. On your phone, download [BatashVR.apk](../../releases/latest/download/BatashVR.apk) (60 MB).
+1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (60 MB), now version 0.13.
 2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
 3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
 4. Open Batash VR and allow the camera.
@@ -76,7 +76,7 @@ Hand and head tracking run on your phone, and so does Onubad. Three things use t
 
 ## Like it?
 
-Give the repository a ⭐ so that more people find it, and choose **Watch → Custom → Releases** to hear about new versions.
+Give the repository a ⭐ so that more people find it, and follow the account to see what comes next. What changed in each version is in the [changelog](CHANGELOG.md).
 
 ## Credits
 
