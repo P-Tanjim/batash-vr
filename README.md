@@ -78,8 +78,18 @@ Hand and head tracking run on your phone, and so does Onubad. Three things use t
 
 Give the repository a ⭐ so that more people find it, and follow the account to see what comes next. What changed in each version is in the [changelog](CHANGELOG.md).
 
-## Credits
+## Using or sharing it? Credit is required
 
-Batash VR is free to download and use. Its source code is not published. It uses work by others, listed with their licences in [CREDITS.md](CREDITS.md).
+Batash VR is made by **[P-Tanjim](https://github.com/P-Tanjim)**. It is free to use, but if you show, share or use it in anything public, such as a video, post or project, you must say who made it and link here:
+
+```
+Batash VR by P-Tanjim: https://github.com/P-Tanjim/batash-vr
+```
+
+Please do not present it as your own. The full terms are in [LICENSE.md](LICENSE.md).
+
+## Work by others
+
+The source code of Batash VR is not published. The app uses work by others, listed with their licences in [CREDITS.md](CREDITS.md).
 
 Batash VR is not connected to Meta or Google.
