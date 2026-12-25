@@ -18,9 +18,9 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 - **Follows your hand with the phone's back camera.** Touch thumb and index finger together to click.
 - **Follows your head without a gyroscope.** The app watches how your room moves in the camera picture. It was built on a phone that has no gyroscope at all.
-- **Floats windows in your room:** YouTube, a browser, notes, a calculator, photos, a clock and a teleprompter. They stay where you put them.
+- **Floats windows in your room:** YouTube, a browser, notes, a calculator, photos, a clock and a teleprompter. Turn your head and they stay where you put them.
 - **Cinema:** watch videos on a big screen in a dark hall, including 360° and 3D videos.
-- **Kopa:** cut blocks with a katana in time with the music. You can use your own songs.
+- **Kopa:** cut blocks with a katana in time with the music. You can use your own songs, and a short lesson shows you how to play.
 - **Onubad:** look at English text and read it in Bangla, on the phone itself.
 - **Bangla typing:** write "ami valo asi" and get Bangla letters.
 - **Places:** swap your room for a starry night, a lake, a snowy forest and more.
@@ -43,7 +43,7 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 ## Install
 
-1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (60 MB), now version 0.13.
+1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (60 MB), now version 0.15.
 2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
 3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
 4. Open Batash VR and allow the camera.
@@ -64,9 +64,10 @@ Good light helps the camera see your hand.
 
 ## Known problems
 
-- In 0.13 a "ghost" hand can sometimes click after your hand has left the view, and the "Aro" (More) menu does not always close. The next version works on both.
-- Very fast hand moves can lose the hand.
-- It uses about 22% of the battery an hour, and the phone gets warm.
+- Windows stay in place when you turn your head, but they can come along when you move forwards or backwards.
+- If you leave the app and come back, the menu can be blank. Closing the app and opening it again may help.
+- Hand tracking can go wrong for a moment. Very fast hand moves can lose the hand.
+- It uses about 20% of the battery an hour, and the phone gets warm.
 - Opening your other phone apps in a window needs Shizuku and has not been tested yet.
 - The app follows your head turning, not walking.
 
