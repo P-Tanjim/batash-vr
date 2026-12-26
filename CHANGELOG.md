@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.21 (27 December 2026)
+
+- The tool for cutting recordings into parts is gone, along with the permissions it needed. Recording in VR still saves to your gallery
+- Groundwork for using the app with a computer. This needs a Windows program that is not published yet
+
+**Known problems**
+- This version was tested on a computer, not yet on a phone
+
+SHA-256 of `download/BatashVR.apk`: `b261e79bcb4f52d105bfdc3223c6f6bd5cbbd3bcaeccaf92d23d6a896ee022ad`
+
 ## 0.20 (26 December 2026)
 
 **New and better**
@@ -13,7 +23,7 @@
 - This version was tested on a computer, not yet on a phone. If windows still shift or the app gets slower, please report it
 - The "Computer" button needs a Windows program that is not published yet
 
-SHA-256 of `download/BatashVR.apk`: `bfa33bb29acdbf505afbad367fe143cdc181886742e03f7d578a5564dd02abb4`
+SHA-256 of the 0.20 APK: `bfa33bb29acdbf505afbad367fe143cdc181886742e03f7d578a5564dd02abb4`
 
 ## 0.19 (26 December 2026)
 
