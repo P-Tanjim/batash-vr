@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.19 (26 December 2026)
+
+This also brings the changes of 0.16 to 0.18, which were not published here.
+
+**New and better**
+- Windows can stay in one spot of your room when you move, or come along with you: the person button on the bar under each window decides
+- A lens setup for VR headsets, on the first start and later under Aro > Lens
+- Recordings are upright (9:16) for social media. You can turn this off in Settings
+- The app notices windows that went blank and draws them again
+- A new way into and out of Kopa
+- The app does less work while your head is still, to keep the phone cooler
+
+**Known problems**
+- Windows can still shift or come along when you walk
+- After some minutes the app can get slower and the hand can lag behind
+- The "Computer" button needs a Windows program that is not published yet
+- Tested on one phone so far (Honor X7e, Android 16)
+
+SHA-256 of `download/BatashVR.apk`: `d5289f7755bce37ebe8ff28a72ac20cded1448d0b883837bac98b4029ff56601`
+
 ## 0.15 (25 December 2026)
 
 This also brings the changes of 0.14, which was not published here.
@@ -17,7 +37,7 @@ This also brings the changes of 0.14, which was not published here.
 - Hand tracking can go wrong for a moment
 - Tested on one phone so far (Honor X7e, Android 16)
 
-SHA-256 of `download/BatashVR.apk`: `21b4014cda00a0d02404e68989d08d1d6582694187ad444d13baf8c8b15946ac`
+SHA-256 of the 0.15 APK: `21b4014cda00a0d02404e68989d08d1d6582694187ad444d13baf8c8b15946ac`
 
 ## 0.13 (25 December 2026)
 

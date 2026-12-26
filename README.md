@@ -18,13 +18,13 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 - **Follows your hand with the phone's back camera.** Touch thumb and index finger together to click.
 - **Follows your head without a gyroscope.** The app watches how your room moves in the camera picture. It was built on a phone that has no gyroscope at all.
-- **Floats windows in your room:** YouTube, a browser, notes, a calculator, photos, a clock and a teleprompter. Turn your head and they stay where you put them.
+- **Floats windows in your room:** YouTube, a browser, notes, a calculator, photos, a clock and a teleprompter. Leave a window in one spot of the room, or let it come along with you.
 - **Cinema:** watch videos on a big screen in a dark hall, including 360° and 3D videos.
 - **Kopa:** cut blocks with a katana in time with the music. You can use your own songs, and a short lesson shows you how to play.
 - **Onubad:** look at English text and read it in Bangla, on the phone itself.
 - **Bangla typing:** write "ami valo asi" and get Bangla letters.
 - **Places:** swap your room for a starry night, a lake, a snowy forest and more.
-- **Recording:** save what you see as a normal video, ready to post.
+- **Recording:** save what you see as an upright 9:16 video, ready to post.
 
 | The menu | Places |
 | --- | --- |
@@ -36,14 +36,14 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 - Android 9 or newer, on a 64-bit ARM phone (nearly all phones of recent years)
 - A working back camera
-- For the full VR view: any phone VR box that leaves the back camera uncovered. You can also try the app with the phone in your hand.
+- For the full VR view: any phone VR box that leaves the back camera uncovered. A short lens setup matches the picture to your eyes. You can also try the app with the phone in your hand.
 
 > [!NOTE]
-> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand. It ran at a steady 30 fps there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
+> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. It runs at about 30 fps there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
 
 ## Install
 
-1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (60 MB), now version 0.15.
+1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (61 MB), now version 0.19.
 2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
 3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
 4. Open Batash VR and allow the camera.
@@ -64,12 +64,13 @@ Good light helps the camera see your hand.
 
 ## Known problems
 
-- Windows stay in place when you turn your head, but they can come along when you move forwards or backwards.
-- If you leave the app and come back, the menu can be blank. Closing the app and opening it again may help.
+- Windows that should stay in one spot of the room can still shift or come along with you, above all when you walk or the room is dark.
+- After some minutes the app can get slower and the hand can lag behind.
 - Hand tracking can go wrong for a moment. Very fast hand moves can lose the hand.
-- It uses about 20% of the battery an hour, and the phone gets warm.
+- The phone gets warm. Earlier versions used 12 to 20% of the battery an hour.
+- The "Computer" button does not work yet for visitors: it needs a Windows program that is not published.
 - Opening your other phone apps in a window needs Shizuku and has not been tested yet.
-- The app follows your head turning, not walking.
+- Walking around works only roughly, and not at all inside the places.
 
 ## Privacy
 
