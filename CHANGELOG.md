@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.20 (26 December 2026)
+
+**New and better**
+- Kopa has no music any more. You hear birds, a stream and wind instead, with new sounds when you cut a block
+- Adding your own audio to the game is no longer possible
+- Windows you leave in one spot of the room are made to stay there without following or turning, so that you can look at them from the side and from behind. They now have thickness and a shadow
+- Less work for the phone: what is off or out of sight rests
+- Scroll buttons in Settings and other long pages
+
+**Known problems**
+- This version was tested on a computer, not yet on a phone. If windows still shift or the app gets slower, please report it
+- The "Computer" button needs a Windows program that is not published yet
+
+SHA-256 of `download/BatashVR.apk`: `bfa33bb29acdbf505afbad367fe143cdc181886742e03f7d578a5564dd02abb4`
+
 ## 0.19 (26 December 2026)
 
 This also brings the changes of 0.16 to 0.18, which were not published here.
@@ -18,7 +33,7 @@ This also brings the changes of 0.16 to 0.18, which were not published here.
 - The "Computer" button needs a Windows program that is not published yet
 - Tested on one phone so far (Honor X7e, Android 16)
 
-SHA-256 of `download/BatashVR.apk`: `d5289f7755bce37ebe8ff28a72ac20cded1448d0b883837bac98b4029ff56601`
+SHA-256 of the 0.19 APK: `d5289f7755bce37ebe8ff28a72ac20cded1448d0b883837bac98b4029ff56601`
 
 ## 0.15 (25 December 2026)
 
@@ -26,7 +41,7 @@ This also brings the changes of 0.14, which was not published here.
 
 **New and better**
 - Far fewer clicks from a "ghost" hand after your hand has left the view
-- Kopa teaches you how to play before the first song
+- Kopa teaches you how to play before the first round
 - Kopa can be played with a fist, as if you hold the katana
 - Your hand stays in view better during fast strokes in Kopa
 - The "Aro" (More) menu closes as it should
@@ -47,7 +62,7 @@ The first public version of Batash VR.
 - Hand control with the phone's back camera: aim, pinch, scroll and move windows
 - Head tracking without a gyroscope
 - YouTube, browser, Cinema, notes and more in floating windows
-- Kopa, the block-cutting music game
+- Kopa, the block-cutting game
 - English to Bangla translation through the camera, on the phone itself
 
 **Known problems**

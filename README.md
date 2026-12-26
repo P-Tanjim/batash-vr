@@ -11,8 +11,8 @@ Batash VR turns an ordinary Android phone into a VR headset that you control wit
 
 A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one person's attempt to get something like it out of a phone they already own.
 
-<p align="center"><img src="media/kopa.gif" alt="Kopa: cutting blocks with a katana to the beat of a song" width="480"></p>
-<p align="center"><sub>Kopa, the built-in block-cutting game. This clip was rendered on a computer from the app's own game code.</sub></p>
+<p align="center"><img src="media/kopa.gif" alt="Kopa: cutting flying blocks with a katana over a river" width="480"></p>
+<p align="center"><sub>Kopa, the built-in block-cutting game. This clip was rendered on a computer from the game code of an earlier version.</sub></p>
 
 ## What it does
 
@@ -20,7 +20,7 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 - **Follows your head without a gyroscope.** The app watches how your room moves in the camera picture. It was built on a phone that has no gyroscope at all.
 - **Floats windows in your room:** YouTube, a browser, notes, a calculator, photos, a clock and a teleprompter. Leave a window in one spot of the room, or let it come along with you.
 - **Cinema:** watch videos on a big screen in a dark hall, including 360° and 3D videos.
-- **Kopa:** cut blocks with a katana in time with the music. You can use your own songs, and a short lesson shows you how to play.
+- **Kopa:** cut flying blocks with a katana by a river in the early light. There is no music, only birds, water, wind and the sound of your cuts. A short lesson shows you how to play.
 - **Onubad:** look at English text and read it in Bangla, on the phone itself.
 - **Bangla typing:** write "ami valo asi" and get Bangla letters.
 - **Places:** swap your room for a starry night, a lake, a snowy forest and more.
@@ -43,7 +43,7 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 ## Install
 
-1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (61 MB), now version 0.19.
+1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (62 MB), now version 0.20.
 2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
 3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
 4. Open Batash VR and allow the camera.
@@ -64,8 +64,7 @@ Good light helps the camera see your hand.
 
 ## Known problems
 
-- Windows that should stay in one spot of the room can still shift or come along with you, above all when you walk or the room is dark.
-- After some minutes the app can get slower and the hand can lag behind.
+- Version 0.20 has changes against windows that shift when you walk and against the app getting slower after some minutes. They passed our tests on a computer, but have not been tried on a phone yet.
 - Hand tracking can go wrong for a moment. Very fast hand moves can lose the hand.
 - The phone gets warm. Earlier versions used 12 to 20% of the battery an hour.
 - The "Computer" button does not work yet for visitors: it needs a Windows program that is not published.
