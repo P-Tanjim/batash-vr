@@ -1,19 +1,28 @@
 # Changelog
 
-## 0.23 (27 December 2026)
+## 0.25 (27 December 2026)
 
-This is the version to download now. 0.25 was here for a short time and was taken back because it had too many problems. If you installed 0.25, uninstall it before you install 0.23.
+This also brings the changes of 0.22 to 0.24, which were not published here.
 
-**New and better since 0.21**
-- Windows stay still while you sit or stand
+**New and better in 0.25**
+- Windows are made to keep their place in the room better when you walk, and can be put up to 30 m away
+- One "360 video" button that finds out by itself how the video is laid out
+- Places have a floor at standing height
+- You leave Kopa through a door, as you enter it
+- Keys turn blue, click and buzz when you type
+- "Aro" (More) is sorted into three cards, and curved windows no longer gleam
+
+**From 0.22 to 0.24**
 - Tap and scroll windows directly with one finger
 - A keyboard in the air
+- A new, simpler menu bar
+- Smoother: 0.24 ran at 60 fps on our test phone
 
 **Known problems**
-- Windows can lag behind or shift when you walk
-- The hand can be lost at times
+- 0.25 is new and still rough. Windows may float or lag behind when you walk
+- The hand can be lost when it is very near or far
 
-SHA-256 of `download/BatashVR.apk`: `883fac2b9b890c796e59f776efe4827a0bd13d497ab551fed3c1872c7e266926`
+SHA-256 of `download/BatashVR.apk`: `aa7c658b7e5159aa50610a900ddc1c40b70935cda6f34e3e6450d1b7ff4966f3`
 
 ## 0.21 (27 December 2026)
 
