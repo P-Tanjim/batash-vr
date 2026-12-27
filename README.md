@@ -39,16 +39,16 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 - For the full VR view: any phone VR box that leaves the back camera uncovered. A short lens setup matches the picture to your eyes. You can also try the app with the phone in your hand.
 
 > [!NOTE]
-> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. Version 0.24 ran at 60 fps there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
+> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. It runs at 30 fps or more there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
 
 ## Install
 
-1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (63 MB), now version 0.25.
+1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (63 MB), now version 0.23.
 2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
 3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
 4. Open Batash VR and allow the camera.
 
-To update, install the new APK over the old one. Your settings stay. The app's menus are in Bangla written with English letters.
+To update, install the new APK over the old one. Your settings stay. **If you installed 0.25, uninstall it first:** Android does not allow going back to 0.23 otherwise, and your settings in the app are lost. The app's menus are in Bangla written with English letters.
 
 ## How to use it
 
@@ -64,9 +64,9 @@ Good light helps the camera see your hand.
 
 ## Known problems
 
-- Version 0.25 has not been tried on a phone yet, only tested on a computer. It changes how windows keep their place when you walk. If they still float or lag behind, please report it.
+- Windows stay still while you sit or stand, but can lag behind or shift when you walk.
 - Hand tracking can go wrong for a moment. Very fast hand moves can lose the hand.
-- The phone gets warm. Version 0.24 used about 13% of the battery an hour.
+- The phone gets warm. Expect it to use about 12 to 20% of the battery an hour.
 - The "Computer" button does not work yet for visitors: it needs a Windows program that is not published.
 - Opening your other phone apps in a window needs Shizuku and has not been tested yet.
 - Walking around works only roughly, and not at all inside the places.
