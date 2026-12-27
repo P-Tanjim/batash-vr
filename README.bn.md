@@ -24,7 +24,7 @@
 
 ## কীভাবে ইনস্টল করবেন
 
-1. ফোনে [BatashVR.apk](../../raw/main/download/BatashVR.apk) (62 MB, ভার্সন 0.21) ডাউনলোড করুন।
+1. ফোনে [BatashVR.apk](../../raw/main/download/BatashVR.apk) (63 MB, ভার্সন 0.25) ডাউনলোড করুন।
 2. ফাইলটা খুলুন। ব্রাউজার থেকে ইনস্টলের অনুমতি চাইলে দিন, তারপর **Install** চাপুন।
 3. Play Store থেকে না আসায় Google Play Protect সতর্ক করতে পারে।
 4. অ্যাপ খুলে ক্যামেরার অনুমতি দিন।

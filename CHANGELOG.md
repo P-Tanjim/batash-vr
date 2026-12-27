@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.25 (27 December 2026)
+
+This also brings the changes of 0.22 to 0.24, which were not published here.
+
+**New and better in 0.25**
+- Windows are made to keep their place in the room better when you walk, and can be put up to 30 m away
+- One "360 video" button that finds out by itself how the video is laid out
+- Places have a floor at standing height
+- You leave Kopa through a door, as you enter it
+- Keys turn blue, click and buzz when you type
+- "Aro" (More) is sorted into three cards, and curved windows no longer gleam
+
+**From 0.22 to 0.24**
+- Tap and scroll windows directly with one finger
+- A keyboard in the air
+- A new, simpler menu bar
+- Smoother: 0.24 ran at 60 fps on our test phone
+
+**Known problems**
+- 0.25 was tested on a computer, not yet on a phone
+- The hand can be lost when it is very near or far
+
+SHA-256 of `download/BatashVR.apk`: `aa7c658b7e5159aa50610a900ddc1c40b70935cda6f34e3e6450d1b7ff4966f3`
+
 ## 0.21 (27 December 2026)
 
 - The tool for cutting recordings into parts is gone, along with the permissions it needed. Recording in VR still saves to your gallery
@@ -8,7 +32,7 @@
 **Known problems**
 - This version was tested on a computer, not yet on a phone
 
-SHA-256 of `download/BatashVR.apk`: `b261e79bcb4f52d105bfdc3223c6f6bd5cbbd3bcaeccaf92d23d6a896ee022ad`
+SHA-256 of the 0.21 APK: `b261e79bcb4f52d105bfdc3223c6f6bd5cbbd3bcaeccaf92d23d6a896ee022ad`
 
 ## 0.20 (26 December 2026)
 

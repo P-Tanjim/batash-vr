@@ -16,7 +16,7 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 ## What it does
 
-- **Follows your hand with the phone's back camera.** Touch thumb and index finger together to click.
+- **Follows your hand with the phone's back camera.** Touch thumb and index finger together to click, or tap a window with one finger.
 - **Follows your head without a gyroscope.** The app watches how your room moves in the camera picture. It was built on a phone that has no gyroscope at all.
 - **Floats windows in your room:** YouTube, a browser, notes, a calculator, photos, a clock and a teleprompter. Leave a window in one spot of the room, or let it come along with you.
 - **Cinema:** watch videos on a big screen in a dark hall, including 360° and 3D videos.
@@ -39,11 +39,11 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 - For the full VR view: any phone VR box that leaves the back camera uncovered. A short lens setup matches the picture to your eyes. You can also try the app with the phone in your hand.
 
 > [!NOTE]
-> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. It runs at about 30 fps there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
+> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. Version 0.24 ran at 60 fps there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
 
 ## Install
 
-1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (62 MB), now version 0.21.
+1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (63 MB), now version 0.25.
 2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
 3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
 4. Open Batash VR and allow the camera.
@@ -64,9 +64,9 @@ Good light helps the camera see your hand.
 
 ## Known problems
 
-- Version 0.21 has not been tried on a phone yet, only tested on a computer. Since 0.20 there are changes against windows that shift when you walk and against the app getting slower after some minutes. If you still see either, please report it.
+- Version 0.25 has not been tried on a phone yet, only tested on a computer. It changes how windows keep their place when you walk. If they still float or lag behind, please report it.
 - Hand tracking can go wrong for a moment. Very fast hand moves can lose the hand.
-- The phone gets warm. Earlier versions used 12 to 20% of the battery an hour.
+- The phone gets warm. Version 0.24 used about 13% of the battery an hour.
 - The "Computer" button does not work yet for visitors: it needs a Windows program that is not published.
 - Opening your other phone apps in a window needs Shizuku and has not been tested yet.
 - Walking around works only roughly, and not at all inside the places.
