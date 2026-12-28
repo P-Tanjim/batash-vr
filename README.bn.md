@@ -2,6 +2,8 @@
 
 <p align="center"><a href="../../raw/main/download/BatashVR.apk"><b>APK ডাউনলোড করুন</b></a> · <a href="README.md">English</a> · <a href="../../issues">সমস্যা জানান</a></p>
 
+<p align="center"><a href="DONATE.md#batash-vr-কে-সাপোর্ট-করুন"><kbd>&nbsp;💛 সাপোর্ট করুন&nbsp;</kbd></a></p>
+
 # Batash VR
 
 সাধারণ Android ফোন দিয়ে VR, চালাবেন শুধু হাত দিয়ে। নিজের ঘরের বাতাসে অ্যাপের জানালা ভাসবে, আর দুই আঙুল এক করলেই ক্লিক হবে। কোনো কন্ট্রোলার লাগে না, ফোনে জাইরোস্কোপ না থাকলেও চলে।
@@ -49,4 +51,4 @@ Batash VR by P-Tanjim: https://github.com/P-Tanjim/batash-vr
 
 নিজের বলে চালানো যাবে না। পুরো শর্ত [LICENSE.md](LICENSE.md)-তে আছে।
 
-ভালো লাগলে একটা ⭐ দিন।
+ভালো লাগলে একটা ⭐ দিন। টাকা দিয়ে সাপোর্ট করতে চাইলে [এই পেজ দেখুন](DONATE.md#batash-vr-কে-সাপোর্ট-করুন)। অ্যাপ ফ্রি-ই থাকবে।

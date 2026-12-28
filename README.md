@@ -7,6 +7,8 @@
 <a href="../../issues">Report a problem</a>
 </p>
 
+<p align="center"><a href="DONATE.md"><kbd>&nbsp;💛 Support Batash VR&nbsp;</kbd></a></p>
+
 Batash VR turns an ordinary Android phone into a VR headset that you control with your bare hand. App windows float in your own room, and you point, pinch and drag them. There is no controller to buy.
 
 A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one person's attempt to get something like it out of a phone they already own.
@@ -78,6 +80,8 @@ Hand and head tracking run on your phone, and so does Onubad. Three things use t
 ## Like it?
 
 Give the repository a ⭐ so that more people find it, and follow the account to see what comes next. What changed in each version is in the [changelog](CHANGELOG.md).
+
+If you want to help with money, see [how to support Batash VR](DONATE.md). The app stays free.
 
 ## Using or sharing it? Credit is required
 
