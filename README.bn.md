@@ -1,6 +1,6 @@
 <p align="center"><img src="media/banner.jpg" alt="Batash VR" width="100%"></p>
 
-<p align="center"><a href="../../raw/main/download/BatashVR.apk"><b>APK ডাউনলোড করুন</b></a> · <a href="README.md">English</a> · <a href="../../issues">সমস্যা জানান</a></p>
+<p align="center"><a href="../../raw/main/download/BatashVR.apk"><b>APK ডাউনলোড করুন</b></a> · <a href="README.md">English</a> · <a href="https://discord.gg/nnP5bwHVqQ">Discord</a> · <a href="../../issues">সমস্যা জানান</a></p>
 
 <p align="center"><a href="DONATE.md#batash-vr-কে-সাপোর্ট-করুন"><kbd>&nbsp;💛 সাপোর্ট করুন&nbsp;</kbd></a></p>
 
@@ -40,6 +40,10 @@
 - **জানালা সরানো:** জানালার নিচের দাগ ধরে অন্য দিকে তাকান
 
 আলো ভালো থাকলে হাত ভালো ধরে। জানা সমস্যাগুলো [ইংরেজি পাতায়](README.md#known-problems) আছে।
+
+## সাহায্য আর নতুন খবর
+
+আটকে গেলে, সমস্যা পেলে বা আইডিয়া থাকলে [Batash VR এর Discord সার্ভারে](https://discord.gg/nnP5bwHVqQ) লিখুন। নতুন ভার্সনের খবরও আগে সেখানেই পাবেন।
 
 ## ব্যবহার বা শেয়ার করলে ক্রেডিট দিতেই হবে
 

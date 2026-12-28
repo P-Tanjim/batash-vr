@@ -4,6 +4,7 @@
 <a href="../../raw/main/download/BatashVR.apk"><b>Download the APK</b></a> ·
 <a href="#install">Install</a> ·
 <a href="README.bn.md">বাংলা</a> ·
+<a href="https://discord.gg/nnP5bwHVqQ">Discord</a> ·
 <a href="../../issues">Report a problem</a>
 </p>
 
@@ -76,6 +77,10 @@ Good light helps the camera see your hand.
 ## Privacy
 
 Hand and head tracking run on your phone, and so does Onubad. Three things use the internet: web pages and YouTube, voice typing, and Google's text reader (ML Kit), which sends Google usage statistics but not your pictures or text. The app asks for the camera to see your hand and room, and for the microphone for voice typing and recording.
+
+## Help and news
+
+Join the [Batash VR Discord](https://discord.gg/nnP5bwHVqQ) to ask for help, report a bug, suggest an idea or hear about new versions first. Testers whose phone has a gyroscope or a wide camera are very welcome. English and Bangla are both fine.
 
 ## Like it?
 
