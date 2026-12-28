@@ -1,5 +1,32 @@
 # Changelog
 
+## 0.26 (28 December 2026)
+
+**New**
+- Menus in English or Banglish
+- A tutorial inside the app
+- Mouse, keyboard and controller. With a controller connected, the app stops looking for your hand
+- A file for older 32-bit phones
+- One screen without a headset
+- An easier lens setup: the two marks move by themselves and you click when they meet. They also reach further
+- "Aro" (More) is sorted anew, and there is a new icon
+
+**Better**
+- Windows shift less when you turn your head
+- A hand that is only half in view no longer clicks or pushes windows
+- The picture size no longer jumps up and down when the phone gets warm
+- Typing with one finger: keys rise, show their letter large, click and buzz
+- The phone does less when it gets hot, and VR ends by itself when it gets very hot
+
+**Known problems**
+- Hand tracking inside Kopa can be worse than before
+- The view brightens suddenly when you leave Kopa
+- Mouse, keyboard, controller and the 32-bit file have not been tried on a real phone yet
+
+SHA-256 of `download/BatashVR.apk`: `756c622205b68d2796c5291c2e70a6ad5053a63f6c9139043de8e3c7d6fb95a4`
+
+SHA-256 of `download/BatashVR-32bit.apk`: `31abaf0f45a629e37b43cf1e4d90882e7a344ebb90a715ced601e07068a5d35e`
+
 ## 0.25 (27 December 2026)
 
 This also brings the changes of 0.22 to 0.24, which were not published here.
@@ -22,7 +49,7 @@ This also brings the changes of 0.22 to 0.24, which were not published here.
 - 0.25 is new and still rough. Windows may float or lag behind when you walk
 - The hand can be lost when it is very near or far
 
-SHA-256 of `download/BatashVR.apk`: `aa7c658b7e5159aa50610a900ddc1c40b70935cda6f34e3e6450d1b7ff4966f3`
+SHA-256 of the 0.25 APK: `aa7c658b7e5159aa50610a900ddc1c40b70935cda6f34e3e6450d1b7ff4966f3`
 
 ## 0.21 (27 December 2026)
 

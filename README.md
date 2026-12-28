@@ -27,6 +27,8 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 - **Onubad:** look at English text and read it in Bangla, on the phone itself.
 - **Bangla typing:** write "ami valo asi" and get Bangla letters.
 - **Places:** swap your room for a starry night, a lake, a snowy forest and more.
+- **Mouse, keyboard and controller:** connect one to your phone and use it in place of your hand. This is new and not yet tried on a real phone.
+- **English or Banglish menus,** and a tutorial inside the app.
 - **Recording:** save what you see as an upright 9:16 video, ready to post.
 
 | The menu | Places |
@@ -37,21 +39,21 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 ## What you need
 
-- Android 9 or newer, on a 64-bit ARM phone (nearly all phones of recent years)
+- Android 9 or newer. Nearly all phones of recent years are 64-bit; for older 32-bit phones there is a file of its own
 - A working back camera
 - For the full VR view: any phone VR box that leaves the back camera uncovered. A short lens setup matches the picture to your eyes. You can also try the app with the phone in your hand.
 
 > [!NOTE]
-> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. Version 0.24 ran at 60 fps there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
+> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. Version 0.26 ran at a steady 30 fps there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
 
 ## Install
 
-1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (63 MB), now version 0.25.
+1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (63 MB), now version 0.26. If your phone says the app does not fit it, it may be an older 32-bit phone: take [BatashVR-32bit.apk](../../raw/main/download/BatashVR-32bit.apk) (57 MB). That file has not been tried on a phone yet.
 2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
 3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
 4. Open Batash VR and allow the camera.
 
-To update, install the new APK over the old one. Your settings stay. The app's menus are in Bangla written with English letters.
+To update, install the new APK over the old one. Your settings stay. The menus are in English. You can switch them to Banglish, which is Bangla in English letters.
 
 ## How to use it
 
@@ -67,9 +69,12 @@ Good light helps the camera see your hand.
 
 ## Known problems
 
-- Version 0.25 is new and still rough. It changes how windows keep their place when you walk. If they still float or lag behind, please report it.
+- In 0.26 hand tracking inside the game Kopa can be worse than before.
+- Windows can still shift a little when you turn your head or walk.
 - Hand tracking can go wrong for a moment. Very fast hand moves can lose the hand.
-- The phone gets warm. Version 0.24 used about 13% of the battery an hour.
+- The view brightens suddenly when you leave Kopa.
+- The phone gets warm. Version 0.26 used about 15% of the battery an hour and reached 40 °C.
+- Mouse, keyboard and controller have not been tried on a real phone yet.
 - The "Computer" button does not work yet for visitors: it needs a Windows program that is not published.
 - Opening your other phone apps in a window needs Shizuku and has not been tested yet.
 - Walking around works only roughly, and not at all inside the places.

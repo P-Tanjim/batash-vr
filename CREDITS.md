@@ -9,6 +9,7 @@
   - Crickets: by Lisa Redfern, soundbible.com 2083, public domain.
 - Font: Inter, SIL Open Font License 1.1.
 - Hand models (`hand_find.tflite`, `hand_read.tflite`, `hand_read_light.tflite`): the palm detector and the full and light landmark models of Google MediaPipe Hands, Apache 2.0. They run on Google LiteRT 2.4.2, Apache 2.0. What leads from the camera picture to the models and from one model to the next is this app's own code, after the arithmetic that MediaPipe publishes with them.
+- The picture with which the app checks at the start whether the phone reads hands rightly: `pointing_up.jpg` from MediaPipe's test pictures, Apache 2.0. Changed: made smaller.
 - Sharpening: RCAS from AMD FidelityFX Super Resolution 1.0, MIT.
 - Other apps in windows: Shizuku API, Apache 2.0.
 - Common Bangla words (`bangla.txt`): FrequencyWords by Hermit Dave, from OpenSubtitles, CC BY-SA 4.0. Changed: only words in Bangla letters that occur at least 4 times.
