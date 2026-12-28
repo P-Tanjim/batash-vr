@@ -44,7 +44,7 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 - For the full VR view: any phone VR box that leaves the back camera uncovered. A short lens setup matches the picture to your eyes. You can also try the app with the phone in your hand.
 
 > [!NOTE]
-> Batash VR is young. So far it has been tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. Version 0.26 ran at a steady 30 fps there. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
+> Batash VR is young. It is made and tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. Version 0.26 ran at a steady 30 fps there. Users have reported 0.25 running well on a Samsung Galaxy S20 FE and with problems on an Infinix GT 30 Pro. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
 
 ## Install
 
@@ -76,7 +76,7 @@ Good light helps the camera see your hand.
 - The phone gets warm. Version 0.26 used about 15% of the battery an hour and reached 40 °C.
 - Mouse, keyboard and controller have not been tried on a real phone yet.
 - The "Computer" button does not work yet for visitors: it needs a Windows program that is not published.
-- Opening your other phone apps in a window needs Shizuku and has not been tested yet.
+- Opening your other phone apps in a window needs Shizuku. We have not tested it, and [one user reports](../../issues/7) that the apps do not open.
 - Walking around works only roughly, and not at all inside the places.
 
 ## Privacy
