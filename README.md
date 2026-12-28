@@ -10,6 +10,10 @@
 
 <p align="center"><a href="DONATE.md"><kbd>&nbsp;💛 Support Batash VR&nbsp;</kbd></a></p>
 
+<h3 align="center">Latest version: 0.26 (28 December 2026)</h3>
+
+<p align="center">To see which version you have, open your phone's <b>Settings → Apps → Batash VR</b>. If your number is lower, download the APK again and install it over the old one. <a href="CHANGELOG.md">What is new</a></p>
+
 Batash VR turns an ordinary Android phone into a VR headset that you control with your bare hand. App windows float in your own room, and you point, pinch and drag them. There is no controller to buy.
 
 A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one person's attempt to get something like it out of a phone they already own.
