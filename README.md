@@ -10,9 +10,9 @@
 
 <p align="center"><a href="DONATE.md"><kbd>&nbsp;💛 Support Batash VR&nbsp;</kbd></a></p>
 
-<h3 align="center">Latest version: 0.26 (28 December 2026)</h3>
+<h3 align="center">Latest version: 0.28.6 (29 December 2026)</h3>
 
-<p align="center">To see which version you have, open your phone's <b>Settings → Apps → Batash VR</b>. If your number is lower, download the APK again and install it over the old one. <a href="CHANGELOG.md">What is new</a></p>
+<p align="center">The version is written at the top of the app's first page. You can also see it in your phone's <b>Settings → Apps → Batash VR</b>. If your number is lower, download the APK again and install it over the old one. <a href="CHANGELOG.md">What is new</a></p>
 
 Batash VR turns an ordinary Android phone into a VR headset that you control with your bare hand. App windows float in your own room, and you point, pinch and drag them. There is no controller to buy.
 
@@ -31,8 +31,10 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 - **Onubad:** look at English text and read it in Bangla, on the phone itself.
 - **Bangla typing:** write "ami valo asi" and get Bangla letters.
 - **Places:** swap your room for a starry night, a lake, a snowy forest and more.
-- **Mouse, keyboard and controller:** connect one to your phone and use it in place of your hand. This is new and not yet tried on a real phone.
-- **English or Banglish menus,** and a tutorial inside the app.
+- **Mouse, keyboard and Bluetooth controller** can be used in place of your hand. You choose what each controller button does.
+- **A second Android phone as a controller:** use it as a mouse pad, as game buttons, or as the sword in Kopa.
+- **Website apps:** Facebook, Messenger, Instagram, TikTok, WhatsApp, Telegram and more, each in its own window.
+- **Menus in 8 languages:** English, Banglish, Arabic, Hindi, Indonesian, Portuguese, Spanish and Turkish. There is a tutorial inside the app.
 - **Recording:** save what you see as an upright 9:16 video, ready to post.
 
 | The menu | Places |
@@ -48,16 +50,16 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 - For the full VR view: any phone VR box that leaves the back camera uncovered. A short lens setup matches the picture to your eyes. You can also try the app with the phone in your hand.
 
 > [!NOTE]
-> Batash VR is young. It is made and tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. Version 0.26 ran at a steady 30 fps there. Users have reported 0.25 running well on a Samsung Galaxy S20 FE and with problems on an Infinix GT 30 Pro. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
+> Batash VR is young. It is made and tested on one phone, a Honor X7e (Helio G81 Ultra, 6 GB RAM, Android 16), held in the hand and in a Shinecon G10 headset. Version 0.28.6 ran at 33 to 35 fps there. Users have reported 0.25 running well on a Samsung Galaxy S20 FE and with problems on an Infinix GT 30 Pro. If you try it on another phone, please [tell us how it went](../../issues/new?template=phone-report.yml).
 
 ## Install
 
-1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (63 MB), now version 0.26. If your phone says the app does not fit it, it may be an older 32-bit phone: take [BatashVR-32bit.apk](../../raw/main/download/BatashVR-32bit.apk) (57 MB). That file has not been tried on a phone yet.
+1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (68 MB), now version 0.28.6. If your phone says the app does not fit it, it may be an older 32-bit phone: take [BatashVR-32bit.apk](../../raw/main/download/BatashVR-32bit.apk) (61 MB). That file has not been tried on a phone yet.
 2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
 3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
 4. Open Batash VR and allow the camera.
 
-To update, install the new APK over the old one. Your settings stay. The menus are in English. You can switch them to Banglish, which is Bangla in English letters.
+To update, install the new APK over the old one. Your settings stay. The menus are in English, and you can switch the language in Settings. Banglish is Bangla in English letters.
 
 ## How to use it
 
@@ -73,15 +75,19 @@ Good light helps the camera see your hand.
 
 ## Known problems
 
-- In 0.26 hand tracking inside the game Kopa can be worse than before.
-- Windows can still shift a little when you turn your head or walk.
-- Hand tracking can go wrong for a moment. Very fast hand moves can lose the hand.
-- The view brightens suddenly when you leave Kopa.
-- The phone gets warm. Version 0.26 used about 15% of the battery an hour and reached 40 °C.
-- Mouse, keyboard and controller have not been tried on a real phone yet.
+- Typing with one finger on the VR keyboard does not work well yet.
+- Using a second phone as a mouse pad does not work well yet.
+- The hand still follows with a small delay, and hand tracking can go wrong for a moment.
+- Windows that should stay in place can still move a little.
+- The menu can be slow to show the time.
+- Closing the window of a phone app may leave that app running in the background.
+- The phone gets warm. Version 0.28.6 used about 18% of the battery an hour and reached 43 °C on the test phone.
+- A Bluetooth controller and the wireless debugging set-up have been tried on few or no real devices.
+- Some older phones cannot open their own apps inside VR at all. The app tells you when that is so.
 - The "Computer" button does not work yet for visitors: it needs a Windows program that is not published.
-- Opening your other phone apps in a window needs Shizuku. We have not tested it, and [one user reports](../../issues/7) that the apps do not open.
 - Walking around works only roughly, and not at all inside the places.
+
+To open your other phone apps in VR, follow the set-up on the app's first page. It uses Android's wireless debugging and needs no extra app. Shizuku also works.
 
 ## Privacy
 

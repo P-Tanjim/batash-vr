@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.28.6 (29 December 2026)
+
+Covers everything since 0.26.
+
+**New**
+- A second Android phone works as a controller: mouse pad, game buttons, gamepad or the sword in Kopa
+- Website apps (Facebook, Messenger, Instagram, TikTok, WhatsApp and more), each in its own window
+- Phone apps can be opened without Shizuku, after a one-time set-up with wireless debugging
+- Menus in Arabic, Hindi, Indonesian, Portuguese, Spanish and Turkish as well
+- Typing on the VR keyboard by dragging over the letters, and emoji
+- A new Kopa landscape with boats, water, mist and fireflies
+- Liquid glass look (off at first), new icons and a new Settings page
+- Compass and GPS, a separate motion sensor for the head, USB cameras on phones that allow them
+- Games open in landscape
+- Choose what each Bluetooth controller button does
+
+**Better**
+- Hand tracking when the wrist turns, on slower phones and far from the camera
+- Only the nearest hand is used when someone else's hand is in view
+- Less heat
+- Full screen hides the menu and buttons by itself
+- Leaving Kopa fades the light in slowly
+- Windows can no longer be pushed so far that they become a dot
+
+**Known problems**
+- One-finger typing on the VR keyboard does not work well yet
+- Using a second phone as a mouse pad does not work well yet
+
+SHA-256
+- BatashVR.apk: `915087ec1d29ef957f131ae6bdc764fc520a0f713e610785398d7e3e8febed4c`
+- BatashVR-32bit.apk: `13065d71dd65858c7bae84b9d867283c74f310c28413bbce651d060c23a988b7`
+
 ## 0.26 (28 December 2026)
 
 **New**
