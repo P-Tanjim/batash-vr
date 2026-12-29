@@ -1,5 +1,12 @@
 # Changelog
 
+## BatashPC 0.4 for Windows (30 December 2026)
+
+- Fix for a window that opened in VR but stayed empty: the program now checks its first pictures itself before sending them, and changes to another way of making them if they are bad or the phone can't show them
+- Not yet confirmed on a real phone
+- Works with app 0.28.6, nothing to update on the phone
+- SHA-256 of BatashPC.zip: `19400e34ee874281aadb9fc8e7b882cdca4b9dbe264a11e7256a543ae6ea9d60`
+
 ## BatashPC 0.2 for Windows (30 December 2026)
 
 - First public release of the program that shows your computer's screen in VR
