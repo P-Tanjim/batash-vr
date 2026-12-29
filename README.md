@@ -77,7 +77,7 @@ Good light helps the camera see your hand.
 
 BatashPC is a small Windows program that shows your computer's screen as a window in VR, where you can click and type on it.
 
-1. On your computer, download [BatashPC.zip](../../raw/main/download/BatashPC.zip) (version 0.4), unzip it and run `BatashPC.exe`. There is nothing to install. Its window is in Banglish.
+1. On your computer, download [BatashPC.zip](../../raw/main/download/BatashPC.zip) (version 0.5), unzip it and run `BatashPC.exe`. There is nothing to install. Its window is in Banglish.
 2. Allow network access if Windows asks. Keep the phone and the computer on the same router.
 3. In Batash VR on the phone, open the menu, then **More** and **Computer**, and pick your computer's name.
 4. The first time, check that both show the same number and press **Ha, eki number** (yes, same number) on the computer.
@@ -85,6 +85,7 @@ BatashPC is a small Windows program that shows your computer's screen as a windo
 Please know before you try it:
 
 - It is early. It can get hot and laggy, and the computer's fans may run loud.
+- If the window in VR stays empty, press **VR e khali? Chapo** in BatashPC on the computer, up to three times.
 - There is no sound from the computer yet.
 - The program is not signed, so Windows may warn about it or block it. Please do not switch off Windows security to run it.
 - It has had very little testing: on few computers, and not yet on a phone with app version 0.28.6.

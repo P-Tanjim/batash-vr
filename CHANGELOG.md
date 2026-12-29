@@ -1,5 +1,12 @@
 # Changelog
 
+## BatashPC 0.5 for Windows (30 December 2026)
+
+- 0.4 did not cure the empty window for everybody. The picture is now made by the processor first and no longer by the graphics chip, whose video some phones seem unable to show. This can make the computer's fans louder
+- New button **VR e khali? Chapo** (empty in VR? press): changes to another way of making the picture while you are connected
+- Not yet confirmed on a real phone
+- SHA-256 of BatashPC.zip: `5724171b1e8359650293afacfbff1935a11b56d17c1a3a7a054c8fe3f8a91246`
+
 ## BatashPC 0.4 for Windows (30 December 2026)
 
 - Fix for a window that opened in VR but stayed empty: the program now checks its first pictures itself before sending them, and changes to another way of making them if they are bad or the phone can't show them
