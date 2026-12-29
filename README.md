@@ -73,6 +73,22 @@ To update, install the new APK over the old one. Your settings stay. The menus a
 
 Good light helps the camera see your hand.
 
+## Your computer's screen in VR
+
+BatashPC is a small Windows program that shows your computer's screen as a window in VR, where you can click and type on it.
+
+1. On your computer, download [BatashPC.zip](../../raw/main/download/BatashPC.zip) (version 0.2), unzip it and run `BatashPC.exe`. There is nothing to install. Its window is in Banglish.
+2. Allow network access if Windows asks. Keep the phone and the computer on the same router.
+3. In Batash VR on the phone, open the menu, then **More** and **Computer**, and pick your computer's name.
+4. The first time, check that both show the same number and press **Ha, eki number** (yes, same number) on the computer.
+
+Please know before you try it:
+
+- It is early. It can get hot and laggy, and the computer's fans may run loud.
+- There is no sound from the computer yet.
+- The program is not signed, so Windows may warn about it or block it. Please do not switch off Windows security to run it.
+- It has had very little testing: on few computers, and not yet on a phone with app version 0.28.6.
+
 ## Known problems
 
 - Typing with one finger on the VR keyboard does not work well yet.
@@ -84,7 +100,7 @@ Good light helps the camera see your hand.
 - The phone gets warm. Version 0.28.6 used about 18% of the battery an hour and reached 43 °C on the test phone.
 - A Bluetooth controller and the wireless debugging set-up have been tried on few or no real devices.
 - Some older phones cannot open their own apps inside VR at all. The app tells you when that is so.
-- The "Computer" button does not work yet for visitors: it needs a Windows program that is not published.
+- The computer program (BatashPC) can get hot and laggy, see [below](#your-computers-screen-in-vr).
 - Walking around works only roughly, and not at all inside the places.
 
 To open your other phone apps in VR, follow the set-up on the app's first page. It uses Android's wireless debugging and needs no extra app. Shizuku also works.

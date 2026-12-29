@@ -15,7 +15,7 @@
 - Common Bangla words (`bangla.txt`): FrequencyWords by Hermit Dave, from OpenSubtitles, CC BY-SA 4.0. Changed: only words in Bangla letters that occur at least 4 times.
 - The hand that holds the katana: made by adapting the right hand of the WebXR Input Profiles assets (`generic-hand`, Amazon.com, Inc. or its affiliates), MIT.
 - English to Bangla: Mozilla's Firefox Translations model en-bn, MPL 2.0 (https://www.mozilla.org/MPL/2.0/), from https://github.com/mozilla/translations. Changed: unpacked. The code that runs it is this app's own.
-- The link to a computer: own code on these libraries. Encryption: snow (the Noise protocol) and RustCrypto's parts below it, Apache 2.0 or MIT; curve25519-dalek and subtle, BSD 3-Clause. Mending lost packets: reed-solomon-simd, MIT and BSD 3-Clause. On the phone: jni, MIT or Apache 2.0.
+- The link to a computer: own code on these libraries. Encryption: snow (the Noise protocol) and RustCrypto's parts below it, Apache 2.0 or MIT; curve25519-dalek and subtle, BSD 3-Clause. Mending lost packets: reed-solomon-simd, MIT and BSD 3-Clause. On the phone: jni, MIT or Apache 2.0. On the computer (BatashPC): windows, fast_image_resize, if-addrs, MIT or Apache 2.0; yuv, BSD 3-Clause or Apache 2.0; OpenH264 by Cisco, BSD 2-Clause.
 
 ## Text reading
 Google ML Kit (text-recognition 16.0.1), closed source, under the ML Kit terms of service

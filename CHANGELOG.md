@@ -1,5 +1,11 @@
 # Changelog
 
+## BatashPC 0.2 for Windows (30 December 2026)
+
+- First public release of the program that shows your computer's screen in VR
+- Known problems: it can get hot and laggy, has no sound, and Windows may block it because it is not signed
+- SHA-256 of BatashPC.zip: `2a010bfbceecdb59cb338ec77068881796fe6706f8ef9de115af61b68fe70c0c`
+
 ## 0.28.6 (29 December 2026)
 
 Covers everything since 0.26.
