@@ -10,9 +10,9 @@
 
 <p align="center"><a href="DONATE.md"><kbd>&nbsp;💛 Support Batash VR&nbsp;</kbd></a></p>
 
-<h3 align="center">Latest version: 0.28.6 (29 December 2026)</h3>
+<h3 align="center">Latest version: 0.28.11 (31 December 2026)</h3>
 
-<p align="center">The version is written at the top of the app's first page. You can also see it in your phone's <b>Settings → Apps → Batash VR</b>. If your number is lower, download the APK again and install it over the old one. <a href="CHANGELOG.md">What is new</a></p>
+<p align="center">The version is written at the top of the app's first page. You can also see it in your phone's <b>Settings → Apps → Batash VR</b>. From 0.28.11 on the app tells you itself when there is a newer one. If your number is lower, download the APK again and install it over the old one. <a href="CHANGELOG.md">What is new</a></p>
 
 Batash VR turns an ordinary Android phone into a VR headset that you control with your bare hand. App windows float in your own room, and you point, pinch and drag them. There is no controller to buy.
 
@@ -33,6 +33,7 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 - **Places:** swap your room for a starry night, a lake, a snowy forest and more.
 - **Mouse, keyboard and Bluetooth controller** can be used in place of your hand. You choose what each controller button does.
 - **A second Android phone as a controller:** use it as a mouse pad, as game buttons, or as the sword in Kopa.
+- **Your phone's own apps** in windows, after a one-time set-up. Pin the ones you use most.
 - **Website apps:** Facebook, Messenger, Instagram, TikTok, WhatsApp, Telegram and more, each in its own window.
 - **Menus in 8 languages:** English, Banglish, Arabic, Hindi, Indonesian, Portuguese, Spanish and Turkish. There is a tutorial inside the app.
 - **Recording:** save what you see as an upright 9:16 video, ready to post.
@@ -54,7 +55,7 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 ## Install
 
-1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (68 MB), now version 0.28.6. If your phone says the app does not fit it, it may be an older 32-bit phone: take [BatashVR-32bit.apk](../../raw/main/download/BatashVR-32bit.apk) (61 MB). That file has not been tried on a phone yet.
+1. On your phone, download [BatashVR.apk](../../raw/main/download/BatashVR.apk) (69 MB), now version 0.28.11. If your phone says the app does not fit it, it may be an older 32-bit phone: take [BatashVR-32bit.apk](../../raw/main/download/BatashVR-32bit.apk) (61 MB). That file has not been tried on a phone yet.
 2. Open the file. Android asks you to allow installs from your browser: allow it, then go back and tap **Install**.
 3. Google Play Protect may warn that it does not know the app, because it does not come from the Play Store.
 4. Open Batash VR and allow the camera.
@@ -88,16 +89,14 @@ Please know before you try it:
 - If the window in VR stays empty, press **VR e khali? Chapo** in BatashPC on the computer, up to three times.
 - There is no sound from the computer yet.
 - The program is not signed, so Windows may warn about it or block it. Please do not switch off Windows security to run it.
-- It has had very little testing: on few computers, and not yet on a phone with app version 0.28.6.
+- It has had very little testing: on few computers, and nobody has confirmed version 0.5 with a phone yet.
 
 ## Known problems
 
-- Typing with one finger on the VR keyboard does not work well yet.
-- Using a second phone as a mouse pad does not work well yet.
-- The hand still follows with a small delay, and hand tracking can go wrong for a moment.
-- Windows that should stay in place can still move a little.
-- The menu can be slow to show the time.
-- Closing the window of a phone app may leave that app running in the background.
+- The camera sees a very fast hand as a blur. The pointer can then fall behind, and the ghost hand can be wrong for a moment.
+- In dim light the hand is often not found.
+- Windows that should stay in place can still move a little. After a longer walk through the room they can stand 25 to 50 cm off for a while, above all on phones without a gyroscope.
+- Typing with one finger on the VR keyboard and using a second phone as a mouse pad were improved, but have had little testing.
 - The phone gets warm. Version 0.28.6 used about 18% of the battery an hour and reached 43 °C on the test phone.
 - A Bluetooth controller and the wireless debugging set-up have been tried on few or no real devices.
 - Some older phones cannot open their own apps inside VR at all. The app tells you when that is so.
@@ -108,7 +107,7 @@ To open your other phone apps in VR, follow the set-up on the app's first page. 
 
 ## Privacy
 
-Hand and head tracking run on your phone, and so does Onubad. Three things use the internet: web pages and YouTube, voice typing, and Google's text reader (ML Kit), which sends Google usage statistics but not your pictures or text. The app asks for the camera to see your hand and room, and for the microphone for voice typing and recording.
+Hand and head tracking run on your phone, and so does Onubad. Four things use the internet: web pages and YouTube, voice typing, Google's text reader (ML Kit), which sends Google usage statistics but not your pictures or text, and a look at this page's list of versions once a day, which sends nothing about you or your phone. You can switch that last one off in Settings. The app asks for the camera to see your hand and room, and for the microphone for voice typing and recording.
 
 ## Help and news
 

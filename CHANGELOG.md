@@ -1,5 +1,41 @@
 # Changelog
 
+## 0.28.11 (31 December 2026)
+
+Covers everything since 0.28.6.
+
+**New**
+- The app tells you when there is a newer version, so you need not look here any more. It looks once a day; you can switch that off in Settings
+- New list of your phone's apps: pin the ones you want first, and the recent ones stand apart
+- A cleaner look everywhere, with soft movements when windows open and pages change
+- New menu of round icons that float in the air, with your phone's apps, websites and places
+- The camera can be switched off in Settings. Hands are not tracked then, but you can still watch films
+- A hand test that tells you how many of your pinches it caught
+- A slider that softens the screen's pixels
+
+**Better**
+- The pointer keeps up with a fast hand better, and the ghost hand trembles and jumps less
+- Windows stay where you put them, and no longer blink or keep a wrong size when you step back and forth
+- Text and icons have softer edges, without coloured rims
+- Keys go down and come up with your finger, with a sound, and holding backspace keeps deleting
+- Hand tracking has more time while a web page or video is open
+- YouTube and other pages fill their whole window
+- Following your head can be switched on and off in the cinema, also with a hand in view
+- Web pages and the camera picture are finer on powerful phones
+- A second phone as a controller sends only touches and buttons, so it reacts faster
+- Closing the window of a phone app closes the app too
+- The menu no longer waits to show the time
+
+**Known problems**
+- The camera sees a very fast hand as a blur, so the pointer can still fall behind and the ghost hand can be wrong for a moment
+- After a longer walk through the room windows can stand 25 to 50 cm off for a while, above all on phones without a gyroscope
+- In dim light the hand is often not found
+- The file for 32-bit phones has not been tried on a phone
+
+SHA-256
+- BatashVR.apk: `2299841bbec73c64994b6858b0c36d30f3621d33b4dc9429bd5d517c911dc4d4`
+- BatashVR-32bit.apk: `d13cd709b7ad488bcded10810b49b0e97ee8488da51f217018f147cbe2dec9ca`
+
 ## BatashPC 0.5 for Windows (30 December 2026)
 
 - 0.4 did not cure the empty window for everybody. The picture is now made by the processor first and no longer by the graphics chip, whose video some phones seem unable to show. This can make the computer's fans louder
