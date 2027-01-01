@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask on the Batash VR Discord
+    url: https://discord.gg/nnP5bwHVqQ
+    about: Quick questions, help with the set-up, and new versions first. English and Bangla are both fine.
+  - name: A security problem
+    url: https://github.com/P-Tanjim/batash-vr/security/advisories/new
+    about: Please report anything that could harm users privately, not in a public issue. See SECURITY.md.
