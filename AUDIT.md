@@ -96,6 +96,25 @@ These were worth checking precisely because they are invisible when they are cor
 - The updater compares versions as integer parts, not as text or as a number, so `0.28.11` is correctly newer than `0.28.6`.
 - This fork is level with `P-Tanjim/batash-vr`; not one tracked file differs.
 
+## What else is in this branch
+
+Two companion pieces ship with this audit, both written from the same data:
+
+- **`i18n/`** — the complete Bengali word list. `bn.json` holds all 632 messages keyed by the
+  exact literals of `enWords`, `bn_words.kt` is the generated `bnWords()` with 632 `put`s (same
+  shape as `enWords`, one line to wire: `BANGLISH("bn") { override fun words() = bnWords() }`),
+  and `tools/check_i18n.py` proves key parity and `%s`/`%d`/`%02d`/`%.0f`/`%.1f`/`%.2f` order and
+  count for every row. The other packs cover 45–84% of these messages and fall back to Banglish
+  mid-sentence; Bengali has no gaps. `i18n/README.md` has the wiring steps and the coverage table.
+- **`HAND-TRACKING.md`** — why the hand seems to let go and why a click needs several tries, with
+  the constants that cause it read out of `classes.dex` (320×240 analysis buffer, OneEuro
+  `minCutoff = 10.0`, a 130 ms tolerance for a missing frame, a leash clamp that pulls the pointer
+  back, a 0.05–0.12 pinch band with no hysteresis), plus seven changes and the settings a user can
+  change today instead.
+
+Neither can reach users through `download/`: changing anything inside a signed APK invalidates
+its v2 signature and a re-sign breaks the update chain, so both need a build from the source.
+
 ## Suggested order
 
 1. Updater verifies the SHA-256 of what it downloads (finding 1).
