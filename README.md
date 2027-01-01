@@ -62,6 +62,9 @@ A Meta Quest 3S costs about 50,000 taka in Bangladesh. This project is one perso
 
 To update, install the new APK over the old one. Your settings stay. The menus are in English, and you can switch the language in Settings. Banglish is Bangla in English letters.
 
+> [!TIP]
+> You can check that the file arrived whole. `sha256sum BatashVR.apk` should print `2299841bbec73c64994b6858b0c36d30f3621d33b4dc9429bd5d517c911dc4d4` (on Windows, `certutil -hashfile BatashVR.apk SHA256`). The same numbers are in [download/SHA256SUMS.txt](download/SHA256SUMS.txt) and in the [changelog](CHANGELOG.md). If yours differs, do not install it: download it again.
+
 ## How to use it
 
 | To do this | Do this |
@@ -107,7 +110,17 @@ To open your other phone apps in VR, follow the set-up on the app's first page. 
 
 ## Privacy
 
-Hand and head tracking run on your phone, and so does Onubad. Four things use the internet: web pages and YouTube, voice typing, Google's text reader (ML Kit), which sends Google usage statistics but not your pictures or text, and a look at this page's list of versions once a day, which sends nothing about you or your phone. You can switch that last one off in Settings. The app asks for the camera to see your hand and room, and for the microphone for voice typing and recording.
+Hand and head tracking run on your phone, and so does Onubad. Four things use the internet: web pages and YouTube, voice typing, Google's text reader (ML Kit), which sends Google usage statistics but not your pictures or text, and a look at this page's list of versions once a day, which sends nothing about you or your phone. You can switch that last one off in Settings.
+
+The app asks for these permissions:
+
+- **Camera** — to see your hand and the room around you. Nothing is recorded or sent unless you press record.
+- **Microphone** — for voice typing and for recording. Nothing is listened to until you press the button.
+- **Location** — only for the compass and the direction reading. Where you are never leaves the phone, and everything else works if you say no.
+- **Photos** — only when you open a picture of your own in a window.
+- **Notifications** — only to keep the link to a second phone or to your computer alive while you are in VR.
+
+With that daily look switched off, the app contacts nothing at all on its own.
 
 ## Help and news
 

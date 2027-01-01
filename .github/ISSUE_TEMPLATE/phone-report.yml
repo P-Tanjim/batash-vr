@@ -8,7 +8,10 @@ body:
     validations: { required: true }
   - type: input
     id: version
-    attributes: { label: Batash VR version, placeholder: "e.g. 0.26" }
+    attributes:
+      label: Batash VR version and Android version
+      description: "The app version is written at the top of the app's first page. The Android version is in Settings > About phone."
+      placeholder: "e.g. 0.28.11 on Android 14"
     validations: { required: true }
   - type: dropdown
     id: works

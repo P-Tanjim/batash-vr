@@ -17,6 +17,16 @@
 - English to Bangla: Mozilla's Firefox Translations model en-bn, MPL 2.0 (https://www.mozilla.org/MPL/2.0/), from https://github.com/mozilla/translations. Changed: unpacked. The code that runs it is this app's own.
 - The link to a computer: own code on these libraries. Encryption: snow (the Noise protocol) and RustCrypto's parts below it, Apache 2.0 or MIT; curve25519-dalek and subtle, BSD 3-Clause. Mending lost packets: reed-solomon-simd, MIT and BSD 3-Clause. On the phone: jni, MIT or Apache 2.0. On the computer (BatashPC): windows, fast_image_resize, if-addrs, MIT or Apache 2.0; yuv, BSD 3-Clause or Apache 2.0; OpenH264 by Cisco, BSD 2-Clause.
 
+## Libraries in the app
+The app is built on these open source libraries. Each keeps its own licence.
+
+- AndroidX (activity, appcompat, core, collection, fragment, lifecycle, savedstate, startup, tracing, annotation), Apache 2.0.
+- Kotlin standard library and kotlinx.coroutines, Apache 2.0.
+- Conscrypt (`org.conscrypt`), the TLS provider, Apache 2.0.
+- Firebase Components and DataTransport, Apache 2.0. They carry the usage statistics of ML Kit, nothing else.
+- EmojiCompat (`androidx.emoji2`), Apache 2.0.
+- Sui (`rikka.sui`), Apache 2.0.
+
 ## Text reading
 Google ML Kit (text-recognition 16.0.1), closed source, under the ML Kit terms of service
 (https://developers.google.com/ml-kit/terms). It works on the phone; ML Kit sends Google usage statistics, not the
