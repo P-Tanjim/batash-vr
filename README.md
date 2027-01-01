@@ -94,6 +94,21 @@ Please know before you try it:
 - The program is not signed, so Windows may warn about it or block it. Please do not switch off Windows security to run it.
 - It has had very little testing: on few computers, and nobody has confirmed version 0.5 with a phone yet.
 
+## Hand tracking and clicking
+
+If the hand seems to let go, or clicking takes several tries, `HAND-TRACKING.md`
+explains what the app does, which settings help today, and which changes the
+source needs. `More > Hand test` in the app prints the counters (`looked`,
+`lost`, `doubted`, `clicks`) that the report is based on.
+
+## Bengali
+
+The complete Bengali word list (632 of 632 messages, where the other languages
+cover 45–84%) is in `i18n/`. `i18n/README.md` says how it is wired into the app,
+`tools/check_i18n.py` checks it. A published APK cannot carry it yet: changing
+strings inside a signed APK breaks the signature, so the pack ships with the next
+build.
+
 ## Known problems
 
 - The camera sees a very fast hand as a blur. The pointer can then fall behind, and the ghost hand can be wrong for a moment.
